@@ -10,6 +10,6 @@ Why MMORPG ?
 >- nice pixel graphics
 >- it's fun when you play!
 
-why Processing ?!
+Why Processing ?!
 
 >- who knows why?
